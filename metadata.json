@@ -1,0 +1,6 @@
+{
+  "name": "Gelecek Haber",
+  "description": "Yapay zeka destekli, modern ve premium tasarımıyla hızlı, tarafsız ve doğru haber akışı sunan yeni nesil haber uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
